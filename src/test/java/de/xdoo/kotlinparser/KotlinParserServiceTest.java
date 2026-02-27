@@ -7,9 +7,9 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class PSIServiceTest {
+class KotlinParserServiceTest {
 
-    private final PSIService service = new PSIService();
+    private final KotlinParserService service = new KotlinParserService();
 
     @Test
     void analyzeSource_smokeTest() {

@@ -25,9 +25,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Service
-public class PSIService {
+public class KotlinParserService {
 
-    private static final Logger log = LoggerFactory.getLogger(PSIService.class);
+    private static final Logger log = LoggerFactory.getLogger(KotlinParserService.class);
     private Disposable disposable;
     private KotlinCoreEnvironment environment;
 
@@ -42,10 +42,6 @@ public class PSIService {
         if (this.disposable != null) {
             Disposer.dispose(this.disposable);
         }
-    }
-
-    public void analyzeSource(String fileName, String source) {
-        analyzeSourceToClassInfos(fileName, source);
     }
 
     public List<ClassInfo> analyzeSourceToClassInfos(String fileName, String source) {
